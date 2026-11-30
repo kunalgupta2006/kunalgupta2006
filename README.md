@@ -1,4 +1,15 @@
+## 📊 GitHub Analytics & Activity
+
 <div align="center">
+
+  <!-- Snake Contribution Animation (Optional: works once GitHub Action is added, degrades cleanly) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+
+  <br/><br/><div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FDE047&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=110&lines=Merry+Christmas+%26+Hi%2C+I'm+Kunal+Gupta+%F0%9F%8E%84;IoT+Systems+%E2%80%A2+Machine+Learning+%E2%80%A2+Full-Stack" alt="Christmas Typing Header" />
 </div>
 
