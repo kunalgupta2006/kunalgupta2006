@@ -53,35 +53,41 @@ Hey! I'm **Kunal Gupta**, an AI & Data Science enthusiast passionate about techn
 
 ## 📊 GitHub Analytics
 
+
+## 📊 GitHub Analytics
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kunalgupta2006&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=kunalgupta2006&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=kunalgupta2006&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalgupta2006&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img src="https://github-readme-stats.vercel.app/api?username=kunalgupta2006&show_icons=true&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Stats"/>
+
+</div>
+
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kunalgupta2006&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
 
 ---
 
 ## 🐍 Watch My Contributions Get Eaten!
 
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kunalgupta2006/kunalgupta2006/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
+  <!-- Snake Contribution Animation (Optional: works once GitHub Action is added, degrades cleanly) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+
+  <br/><br/>
 
 </div>
 
