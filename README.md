@@ -1,40 +1,27 @@
-
-
 <div align="center">
 
-![Kunal Gupta](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=250&section=header&text=KUNAL%20GUPTA&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=40)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=230&section=header&text=KUNAL%20GUPTA&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=40" width="100%" alt="Kunal Gupta animated header"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=22&duration=1800&pause=700&color=00D4FF&center=true&vCenter=true&width=850&height=65&lines=HEY%2C+I'M+KUNAL+GUPTA;AI+%26+DATA+SCIENCE+ENTHUSIAST;BUILDING+REAL+WORLD+PROJECTS;ALWAYS+LEARNING+%26+INNOVATING" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=22&duration=1800&pause=700&color=00D4FF&center=true&vCenter=true&width=850&height=65&lines=AI+%26+DATA+SCIENCE+ENTHUSIAST;BUILDING+REAL-WORLD+PROJECTS;ALWAYS+LEARNING+%26+INNOVATING" alt="Typing animation"/>
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/kunalgupta2006">
-<img src="https://komarev.com/ghpvc/?username=kunalgupta2006&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
-</a>
-
-<a href="https://github.com/kunalgupta2006?tab=followers">
-<img src="https://img.shields.io/github/followers/kunalgupta2006?style=for-the-badge&logo=github&color=7B2FF7"/>
-</a>
+<a href="https://github.com/kunalgupta2006"><img src="https://komarev.com/ghpvc/?username=kunalgupta2006&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS" alt="Profile views"/></a>
+<a href="https://github.com/kunalgupta2006?tab=followers"><img src="https://img.shields.io/github/followers/kunalgupta2006?style=for-the-badge&logo=github&color=7B2FF7" alt="Followers"/></a>
 
 </div>
-
 
 ---
 
 ## 👨‍💻 About Me
 
-<img align="right" width="190" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+Hey! I'm **Kunal Gupta**, an AI & Data Science enthusiast interested in building useful technology and solving real-world problems.
 
-Hey! I'm **Kunal Gupta**, an AI & Data Science enthusiast passionate about technology, innovation and problem-solving.
-
-- 🔭 Exploring Artificial Intelligence & Machine Learning.
-- 🌱 Learning Python, DSA and new technologies.
-- 📊 Interested in Data Analytics and visualization.
-- 💡 Building solutions for real-world problems.
-- 🚀 Turning ideas into practical projects.
-- 🎯 Growing every day as a developer.
-
-<br clear="right"/>
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🐍 Learning Python, DSA and software development
+- 📊 Interested in Data Analytics and visualization
+- 💡 Turning ideas into practical projects
+- 🚀 Continuously learning, experimenting and improving
 
 ---
 
@@ -42,77 +29,102 @@ Hey! I'm **Kunal Gupta**, an AI & Data Science enthusiast passionate about techn
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql,html,css,js,git,github,vscode,figma&theme=dark&perline=5"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,mysql,html,css,js,git,github,vscode,figma&theme=dark&perline=5" alt="Tech stack"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange"/>
-<img src="https://img.shields.io/badge/Data%20Science-1D6F42?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/Data%20Science-1D6F42?style=for-the-badge&logo=databricks&logoColor=white" alt="Data Science"/>
 
 </div>
 
 ---
-
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=kunalgupta2006&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak"/>
+<a href="https://github.com/kunalgupta2006">
+<img src="https://streak-stats.demolab.com?user=kunalgupta2006&theme=tokyonight&hide_border=true" width="80%" alt="GitHub streak"/>
+</a>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=kunalgupta2006&show_icons=true&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=kunalgupta2006&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="80%" alt="GitHub stats"/>
 
-</div>
+<br/><br/>
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalgupta2006&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="60%" alt="Top languages"/>
 
 </div>
 
 ---
 
-
-
-## 🐍 Watch My Contributions Get Eaten!
+## 🐍 Contribution Snake
 
 <div align="center">
 
-  <!-- Snake Contribution Animation (Optional: works once GitHub Action is added, degrades cleanly) -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+<img src="https://raw.githubusercontent.com/kunalgupta2006/kunalgupta2006/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
-  <br/><br/>
+</div>
 
 ---
 
-## 🚀 My Projects
+## 🚀 Explore My Work
 
 <div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 🤖 AI & Machine Learning
+
+Exploring intelligent systems, predictive models and practical AI applications.
 
 <a href="https://github.com/kunalgupta2006?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20Projects-7B2FF7?style=for-the-badge&logo=github&logoColor=white" alt="Explore AI projects"/>
 </a>
 
-</div>
+</td>
+<td align="center" width="50%">
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 📊 Data Analytics & Visualization
-- 💻 Software Development
-- 🌍 Real-world problem-solving applications
+### 📊 Data Analytics
 
----
+Working with data, extracting insights and creating meaningful visualizations.
 
-## 🧩 Problem Solving
+<a href="https://github.com/kunalgupta2006?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20Projects-00A6A6?style=for-the-badge&logo=github&logoColor=white" alt="Explore analytics projects"/>
+</a>
 
-<div align="center">
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 💻 Software Development
+
+Building applications, experimenting with tools and improving coding skills.
+
+<a href="https://github.com/kunalgupta2006?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore development projects"/>
+</a>
+
+</td>
+<td align="center" width="50%">
+
+### 🧩 Problem Solving
+
+Practising programming and sharpening logical thinking through coding challenges.
 
 <a href="https://leetcode.com/u/Kunalkunal1002/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
 </a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -122,21 +134,10 @@ Hey! I'm **Kunal Gupta**, an AI & Data Science enthusiast passionate about techn
 
 <div align="center">
 
-<a href="https://github.com/kunalgupta2006">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/kunal-gupta-02a941325/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:kunalguptaa2006@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/Kunalkunal1002/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<a href="https://github.com/kunalgupta2006"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/kunal-gupta-02a941325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:kunalguptaa2006@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/u/Kunalkunal1002/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 
 </div>
 
@@ -144,13 +145,10 @@ Hey! I'm **Kunal Gupta**, an AI & Data Science enthusiast passionate about techn
 
 <div align="center">
 
-### 💭 Developer Mindset
-
-*"Great things are built one commit at a time."*
+*“Great things are built one commit at a time.”*
 
 **Thanks for visiting my profile! ⭐**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00D4FF,100:090979&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00D4FF,100:090979&height=120&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
-````
